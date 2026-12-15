@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: spring-ai-basics
+
+  ai:
+    model:
+      chat: ollama
+
+    ollama:
+      base-url: http://localhost:11434
+
+      chat:
+        format: json # Change if wanted to generate structured outputs
+        model: gemma4:e2b
+
+      init:
+        pull-model-strategy: never
