@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: spring-ai-structured-outputs
+
+  ai:
+    model:
+      chat: ollama
+
+    ollama:
+      base-url: http://localhost:11434
+
+      chat:
+        model: gemma4:e2b
+
+      init:
+        pull-model-strategy: never

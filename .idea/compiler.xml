@@ -7,12 +7,18 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="spring-ai-basics" />
+        <module name="spring-ai-prompts" />
+        <module name="spring-ai-context-stuffing" />
+        <module name="spring-ai-structured-outputs" />
       </profile>
     </annotationProcessing>
   </component>
   <component name="JavacSettings">
     <option name="ADDITIONAL_OPTIONS_OVERRIDE">
       <module name="spring-ai-basics" options="-parameters" />
+      <module name="spring-ai-context-stuffing" options="-parameters" />
+      <module name="spring-ai-prompts" options="-parameters" />
+      <module name="spring-ai-structured-outputs" options="-parameters" />
     </option>
   </component>
 </project>
