@@ -5,6 +5,9 @@
     <option name="originalFiles">
       <list>
         <option value="$PROJECT_DIR$/spring-ai-basics/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-ai-context-stuffing/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-ai-prompts/pom.xml" />
+        <option value="$PROJECT_DIR$/spring-ai-structured-outputs/pom.xml" />
       </list>
     </option>
   </component>
